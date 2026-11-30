@@ -210,6 +210,13 @@
   .fact .burn { font-family: var(--font-head); font-weight: 600; color: var(--text); font-size: 18px; margin-top: 22px; }
   .fact cite { display: block; font-style: normal; font-size: 12px; color: var(--text-soft); margin-top: 18px; }
 
+  .build { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 56px; }
+  .build li { border-top: 2px solid var(--ember-deep); padding-top: 18px; }
+  .build h3 { font-size: 21px; font-weight: 600; line-height: 1.25; margin-top: 10px; }
+  .build p { font-size: 16px; color: var(--text-mid); margin-top: 10px; }
+  .insight p.build-line { color: var(--text); margin-top: 44px; max-width: 34ch; }
+  .build-line { font-family: var(--font-head); font-size: clamp(19px, 2.2vw, 24px); font-weight: 600; line-height: 1.3; margin-top: 40px; max-width: 34ch; text-wrap: balance; }
+
   /* GUIDE */
   .guide { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   .guide blockquote { font-family: var(--font-head); font-size: clamp(26px, 3.4vw, 40px); font-weight: 700; line-height: 1.18; letter-spacing: -.02em; max-width: 22ch; text-wrap: balance; }
@@ -360,7 +367,7 @@
     .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-grid, .insight-grid, .guide-grid, .pair, .proof-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
     .pair, .proof-grid { gap: 20px; }
-    .steps, .social-grid { grid-template-columns: minmax(0, 1fr); }
+    .steps, .social-grid, .build { grid-template-columns: minmax(0, 1fr); }
     .engine { max-width: 420px; }
     .nav-links a.plain { display: none; }
     #workout-chart { height: 320px; }
@@ -505,8 +512,7 @@
         a stronger heart, fuller lungs, more oxygen getting where it needs to go.
       </p>
       <p>
-        That engine is what burns fat and powers everything that comes after. It gets built weeks before your body looks any different,
-        and it's something you can measure.
+        That engine gets built from the inside out, weeks before your body looks any different. Here is what's growing.
       </p>
     </div>
     <aside class="fact">
@@ -519,6 +525,26 @@
       <p class="burn">So when it gets hard, remember: the struggle is the burn.</p>
       <cite>Source: Meerman &amp; Brown, &ldquo;When somebody loses weight, where does the fat go?&rdquo; BMJ, 2014.</cite>
     </aside>
+  </div>
+  <div class="wrap">
+    <ol class="build">
+      <li>
+        <div class="step-num">01 &middot; HEART</div>
+        <h3>A stronger pump</h3>
+        <p>Your heart is a muscle, and it trains like one. It pushes out more blood with every beat, and your blood volume grows, so more oxygen leaves your lungs on each trip.</p>
+      </li>
+      <li>
+        <div class="step-num">02 &middot; VESSELS</div>
+        <h3>More roads to the muscle</h3>
+        <p>Your body grows new capillaries, the tiny vessels that wrap around each muscle fiber. More of them means more oxygen delivered right where the work happens.</p>
+      </li>
+      <li>
+        <div class="step-num">03 &middot; MITOCHONDRIA</div>
+        <h3>More furnaces in every cell</h3>
+        <p>Inside every muscle cell, mitochondria are where oxygen is used to burn fuel. Training makes them multiply and grow, so each cell can take in more oxygen and burn more fat.</p>
+      </li>
+    </ol>
+    <p class="build-line">None of this shows in the mirror. It shows in how your heart responds, and that's what Challenge 23 measures.</p>
   </div>
 </section>
 
