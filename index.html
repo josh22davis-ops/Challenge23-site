@@ -6,7 +6,7 @@
 <title>Challenge 23 | The Simplest Workout. The Most Feedback.</title>
 <meta name="description" content="Challenge 23 is a precisely measured 23-minute workout. You push, you recover, and you watch your heart rate recovery improve, session after session.">
 <meta property="og:title" content="Challenge 23 | The Simplest Workout. The Most Feedback.">
-<meta property="og:description" content="Watch your fitness improve before the mirror shows it. A precisely measured 23-minute workout with a score every session.">
+<meta property="og:description" content="84% of the fat you lose leaves through your lungs. Challenge 23 is a precisely measured 23-minute workout that scores the engine doing the work.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://challenge23.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,8 +97,11 @@
     margin-bottom: 20px;
   }
   .hero h1 { font-size: clamp(36px, 5.2vw, 60px); font-weight: 700; line-height: 1.06; }
-  .hero .explainer { font-size: 19px; color: var(--on-ink-mid); margin-top: 24px; max-width: 46ch; }
-  .hero .explainer strong { color: var(--on-ink); font-weight: 600; }
+  .hero h1 .num { font-family: var(--font-num); font-weight: 600; color: var(--ember); letter-spacing: -.04em; }
+  .hook-sub { font-size: 20px; color: var(--on-ink); margin-top: 22px; max-width: 44ch; }
+  .pitch { margin-top: 28px; padding-left: 18px; border-left: 3px solid var(--ember); max-width: 48ch; }
+  .pitch .tagline { font-size: 18px; margin-bottom: 8px; }
+  .hero .explainer { font-size: 17px; color: var(--on-ink-mid); }
   .hero-meta {
     font-family: var(--font-num); font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
     color: var(--on-ink-mid); margin-top: 16px;
@@ -185,6 +188,7 @@
   .fact {
     background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 34px 32px;
   }
+  .fact .big sub { font-size: .5em; vertical-align: baseline; position: relative; top: .12em; }
   .fact .big { font-family: var(--font-num); font-size: clamp(64px, 9vw, 104px); font-weight: 600; line-height: 1; color: var(--ember-deep); letter-spacing: -.04em; }
   .fact h3 { font-size: 22px; font-weight: 600; line-height: 1.25; margin-top: 14px; }
   .fact p { font-size: 16px; }
@@ -360,12 +364,15 @@
 <header class="band-ink hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="tagline">The simplest workout. The most feedback.</p>
-      <h1>Watch your fitness improve before the mirror shows it.</h1>
-      <p class="explainer">
-        <strong>Challenge 23 is a 23-minute workout.</strong> You push, you recover. You push, you recover.
-        It's precisely measured, so you can watch your heart rate recovery improve.
-      </p>
+      <h1><span class="num">84%</span> of the fat you lose leaves through your lungs.</h1>
+      <p class="hook-sub">You breathe it out as carbon dioxide. Burning fat runs on your heart and lungs, and that's what Challenge 23 measures.</p>
+      <div class="pitch">
+        <p class="tagline">Challenge 23. The simplest workout. The most feedback.</p>
+        <p class="explainer">
+          It's a 23-minute workout. You push, you recover. You push, you recover.
+          It's precisely measured, so you can watch your heart rate recovery improve.
+        </p>
+      </div>
 
       <div class="form-wrap" id="signup">
         <form class="email-form" action="https://script.google.com/macros/s/AKfycbyRLNWDLtjCwIUudarNPFmSYh_Kzw9gwt9wAjl9KqIYnynJUifZBiDx_SIISWBfKjw/exec" method="POST" target="hidden_iframe" onsubmit="handleSubmit(this)">
@@ -454,10 +461,10 @@
       </p>
     </div>
     <aside class="fact">
-      <div class="big">84%</div>
-      <h3>of the fat you lose leaves through your lungs, as carbon dioxide.</h3>
+      <div class="big">CO<sub>2</sub></div>
+      <h3>Fat doesn't melt. You breathe it out.</h3>
       <p style="color: var(--text-mid); margin-top: 12px;">
-        Fat doesn't melt. It's burned with oxygen and you breathe it out, one breath at a time.
+        Fat is burned with oxygen and turned into carbon dioxide, and about 84% of it leaves one breath at a time.
         Your heart and lungs bring the oxygen in and carry the fat out.
       </p>
       <p class="burn">So when it gets hard, remember: the struggle is the burn.</p>
