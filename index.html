@@ -6,7 +6,7 @@
 <title>Challenge 23 | The Simplest Workout. The Most Feedback.</title>
 <meta name="description" content="Challenge 23 is a precisely measured 23-minute workout. You push, you recover, and you watch your heart rate recovery improve, session after session.">
 <meta property="og:title" content="Challenge 23 | The Simplest Workout. The Most Feedback.">
-<meta property="og:description" content="84% of the fat you lose leaves through your lungs. Challenge 23 is a precisely measured 23-minute workout that scores the engine doing the work.">
+<meta property="og:description" content="Know your workout is working, every session. Challenge 23 is a precisely measured 23-minute workout with a score each time you finish.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://challenge23.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -99,6 +99,10 @@
   .hero h1 { font-size: clamp(36px, 5.2vw, 60px); font-weight: 700; line-height: 1.06; }
   .hero h1 .num { font-family: var(--font-num); font-weight: 600; color: var(--ember); letter-spacing: -.04em; }
   .hook-sub { font-size: 20px; color: var(--on-ink); margin-top: 22px; max-width: 44ch; }
+  .lungfact { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 28px; align-items: center; margin-top: 64px; padding: 26px 30px; border: 1px solid var(--ink-line); border-radius: 16px; background: var(--ink-2); }
+  .lungfact .num { font-family: var(--font-num); font-size: clamp(52px, 7vw, 84px); font-weight: 600; line-height: 1; color: var(--ember); letter-spacing: -.04em; }
+  .lungfact p { font-size: 18px; color: var(--on-ink-mid); max-width: 62ch; }
+  .lungfact strong { color: var(--on-ink); font-weight: 600; }
   .pitch { margin-top: 28px; padding-left: 18px; border-left: 3px solid var(--ember); max-width: 48ch; }
   .pitch .tagline { font-size: 18px; margin-bottom: 8px; }
   .hero .explainer { font-size: 17px; color: var(--on-ink-mid); }
@@ -332,6 +336,7 @@
   @media (max-width: 460px) {
     body { font-size: 16px; }
     .wrap { padding: 0 18px; }
+    .lungfact { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 22px 20px; margin-top: 44px; }
     .email-form { flex-direction: column; }
     .email-form button { width: 100%; }
     .hrr-block-range { display: none; }
@@ -364,8 +369,8 @@
 <header class="band-ink hero">
   <div class="wrap hero-grid">
     <div>
-      <h1><span class="num">84%</span> of the fat you lose leaves through your lungs.</h1>
-      <p class="hook-sub">You breathe it out as carbon dioxide. Burning fat runs on your heart and lungs, and that's what Challenge 23 measures.</p>
+      <h1>Know your workout is working. Every session.</h1>
+      <p class="hook-sub">You're short on time and you want results you can see. Challenge 23 gives you a score after every 23-minute session, weeks before the mirror or the scale has anything to say.</p>
       <div class="pitch">
         <p class="tagline">Challenge 23. The simplest workout. The most feedback.</p>
         <p class="explainer">
@@ -410,6 +415,13 @@
       </dl>
       <figcaption class="fig-note">Illustration. Example scores.</figcaption>
     </figure>
+  </div>
+  <div class="wrap">
+    <aside class="lungfact">
+      <div class="num">84%</div>
+      <p><strong>of the fat you lose leaves through your lungs, as carbon dioxide.</strong>
+      Burning fat runs on your heart and lungs. That's the engine Challenge 23 measures, so your score tells you it's getting stronger.</p>
+    </aside>
   </div>
 </header>
 
