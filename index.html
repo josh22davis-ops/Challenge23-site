@@ -185,6 +185,13 @@
   .readout-line em { font-style: normal; color: var(--ember); }
   .stakes .fig-note { margin-top: 14px; max-width: 70ch; }
 
+  .fast { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 48px; }
+  .fast-card { background: var(--ink-2); border: 1px solid var(--ink-line); border-radius: 16px; padding: 30px 28px; }
+  .fast-num { font-family: var(--font-num); font-size: clamp(30px, 4vw, 44px); font-weight: 600; line-height: 1; color: var(--ember); letter-spacing: -.03em; text-transform: uppercase; }
+  .fast-card h3 { font-size: 22px; font-weight: 600; line-height: 1.25; margin-top: 16px; color: var(--on-ink); }
+  .fast-card p { font-size: 16px; color: var(--on-ink-mid); margin-top: 10px; }
+  .stakes .fig-note { margin-top: 16px; max-width: 80ch; }
+
   /* INSIGHT */
   .insight-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
   .insight p { color: var(--text-mid); margin-top: 18px; max-width: 52ch; }
@@ -326,6 +333,7 @@
   @media (max-width: 860px) {
     .band { padding: 68px 0; }
     .hero { padding: 48px 0 64px; }
+    .fast { grid-template-columns: minmax(0, 1fr); }
     .hero-grid, .insight-grid, .guide-grid, .pair, .proof-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
     .pair, .proof-grid { gap: 20px; }
     .steps, .social-grid { grid-template-columns: minmax(0, 1fr); }
@@ -435,6 +443,19 @@
       The work is real. You just can't see it yet. That stretch is where people stop.
     </p>
 
+    <div class="fast">
+      <div class="fast-card">
+        <div class="fast-num">2 weeks</div>
+        <h3>Your cardiovascular system responds fast.</h3>
+        <p>Your heart and lungs react to a hybrid HIIT workout long before your body looks any different. In training studies, measurable changes showed up within two weeks, after about six sessions.</p>
+      </div>
+      <div class="fast-card">
+        <div class="fast-num">Every session</div>
+        <h3>Seeing it keeps you going.</h3>
+        <p>Progress you can see is the best reason to come back. Challenge 23 scores that early change each time you finish, so the weeks that used to feel like nothing become the weeks you watch yourself improve.</p>
+      </div>
+    </div>
+    <p class="fig-note">Two-week findings come from published studies of high-intensity training (for example Talanian et al., Journal of Applied Physiology, 2007), not from Challenge 23 users. Results vary from person to person.</p>
   </div>
 </section>
 
