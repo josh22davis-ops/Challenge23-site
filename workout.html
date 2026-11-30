@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CHALLENGE 23 — The Science Behind the 23-Minute Workout</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap');
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
-    background: #000;
+    background: #14171a;
     color: #fff;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     min-height: 100vh;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
@@ -206,9 +206,34 @@
     .audience-grid { grid-template-columns: 1fr; }
     .cycle-multiplier { font-size: 40px; }
   }
+
+  /* Align with the redesigned home page */
+  h1, h2, h3, h4 { font-family: 'Sora', 'Avenir Next', 'Segoe UI', sans-serif; }
+  .site-nav { position: sticky; top: 0; z-index: 100; background: rgba(20,23,26,.92); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,.1); }
+  .site-nav-in { max-width: 1080px; margin: 0 auto; padding: 0 24px; height: 60px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .site-nav .logo { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 18px; color: #f1f3f4; text-decoration: none; letter-spacing: -.02em; }
+  .site-nav .logo span { color: #ff6f2e; }
+  .site-nav .links { display: flex; align-items: center; gap: 26px; }
+  .site-nav .links a.plain { font-family: 'Sora', sans-serif; font-size: 13px; font-weight: 500; color: #a9b2b9; text-decoration: none; }
+  .site-nav .links a.plain:hover { color: #f1f3f4; }
+  .site-nav .cta { font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 600; color: #fff; background: #c8420f; text-decoration: none; padding: 10px 20px; border-radius: 8px; }
+  .site-nav .cta:hover { background: #a9360a; }
+  @media (max-width: 860px) { .site-nav .links a.plain { display: none; } }
 </style>
 </head>
 <body>
+
+<nav class="site-nav">
+  <div class="site-nav-in">
+    <a class="logo" href="index.html">Challenge <span>23</span></a>
+    <div class="links">
+      <a class="plain" href="system-log.html">System Log</a>
+      <a class="plain" href="index.html#plan">How it works</a>
+      <a class="plain" href="index.html#feedback">The score</a>
+      <a class="cta" href="index.html#signup">Join the Waitlist</a>
+    </div>
+  </div>
+</nav>
 
 <!-- ═══ HEADER ═══ -->
 <div class="header">

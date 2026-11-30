@@ -6,7 +6,7 @@
 <title>Challenge 23 — I Stopped Tracking My Workouts and Started Tracking My Fitness</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #fafaf8;
@@ -493,6 +493,18 @@
     .email-form { flex-direction: column; }
     .email-form button { padding: 14px; }
   }
+
+  /* Align with the redesigned home page */
+  :root {
+    --bg: #f3f4f2; --accent: #c8420f; --accent-warm: #a9360a;
+    --border-accent: rgba(200,66,15,.2);
+    --font-body: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+  }
+  nav { background: rgba(20,23,26,.92); border-bottom: 1px solid rgba(255,255,255,.1); }
+  nav .logo { color: #f1f3f4; text-decoration: none; }
+  nav .logo span { color: #ff6f2e; }
+  nav .nav-cta { background: #c8420f; color: #fff; border: 1px solid #c8420f; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  nav .nav-cta:hover { background: #a9360a; }
 </style>
 </head>
 <body>
@@ -561,7 +573,7 @@
 <!-- NARRATIVE: HRR -->
 <div class="narrative reveal">
   <p>
-    Heart rate recovery is one of the strongest indicators of cardiovascular health. Doctors use it. Researchers publish on it. But no fitness app actually tracks it — you're left checking your own pulse with no record.
+    Heart rate recovery is one of the strongest indicators of cardiovascular health. Doctors use it. Researchers publish on it. But it's hard to track on your own — you're left checking your pulse with no record.
   </p>
   <p>
     Challenge 23 measures it automatically. After every work phase, the app records how far your heart rate drops in 60 seconds. Six times per session. No manual pulse checks. No guessing.
@@ -659,7 +671,7 @@
 <!-- NARRATIVE: THE KEY INSIGHT -->
 <div class="narrative reveal">
   <p class="pull-quote">
-    Because the workout never changes, I can actually see my fitness <span>improving week over week.</span>
+    Because the timing stays the same, I can actually see my fitness <span>improving week over week.</span>
   </p>
   <p>
     That's the thing most people miss. If you do a different workout every day, there's no baseline. You can't compare Tuesday's circuit to Thursday's HIIT class. The variables are different every time.
