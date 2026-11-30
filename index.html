@@ -307,6 +307,25 @@
   .scores h4 { font-size: 16px; font-weight: 600; }
   .scores p { font-size: 14px; color: var(--text-mid); line-height: 1.5; margin-top: 2px; }
 
+  /* ACTIONS */
+  .alt-actions { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; font-family: var(--font-head); font-size: 14px; font-weight: 600; }
+  .alt-actions.center { justify-content: center; margin-top: 22px; }
+  .alt-actions a { color: var(--on-ink); text-decoration: underline; text-decoration-color: var(--ember); text-underline-offset: 4px; }
+  .alt-actions a:hover { color: var(--ember); }
+  .alt-actions .soon { color: var(--dim); }
+  .alt-actions small { font-family: var(--font-num); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink-line); border-radius: 4px; padding: 1px 5px; margin-left: 4px; }
+  .actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+  .action { display: flex; flex-direction: column; gap: 10px; background: var(--ink-2); border: 1px solid var(--ink-line); border-radius: 16px; padding: 24px 22px; text-decoration: none; color: var(--on-ink); transition: border-color .2s, transform .2s; }
+  a.action:hover { border-color: var(--ember); transform: translateY(-2px); }
+  .action.primary { background: var(--ember-deep); border-color: var(--ember-deep); }
+  .action-k { font-family: var(--font-head); font-size: 20px; font-weight: 700; }
+  .action-d { font-size: 15px; line-height: 1.5; color: var(--on-ink-mid); flex: 1; }
+  .action.primary .action-d { color: rgba(255,255,255,.88); }
+  .action-go { font-family: var(--font-head); font-size: 13px; font-weight: 600; color: var(--ember); overflow-wrap: anywhere; }
+  .action.primary .action-go { color: #fff; }
+  .action.soon { opacity: .62; }
+  .action.soon .action-go { color: var(--on-ink-mid); }
+
   /* SOCIAL */
   .social-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
   .social-grid div { border-top: 2px solid var(--ember-deep); padding-top: 18px; }
@@ -334,6 +353,7 @@
     .band { padding: 68px 0; }
     .hero { padding: 48px 0 64px; }
     .fast { grid-template-columns: minmax(0, 1fr); }
+    .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-grid, .insight-grid, .guide-grid, .pair, .proof-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
     .pair, .proof-grid { gap: 20px; }
     .steps, .social-grid { grid-template-columns: minmax(0, 1fr); }
@@ -345,6 +365,7 @@
     body { font-size: 16px; }
     .wrap { padding: 0 18px; }
     .lungfact { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 22px 20px; margin-top: 44px; }
+    .actions { grid-template-columns: minmax(0, 1fr); }
     .email-form { flex-direction: column; }
     .email-form button { width: 100%; }
     .hrr-block-range { display: none; }
@@ -368,6 +389,7 @@
       <a class="plain" href="system-log.html">System Log</a>
       <a class="plain" href="#plan">How it works</a>
       <a class="plain" href="#feedback">The score</a>
+      <a class="plain" href="mailto:support@challenge23.com">Ask a question</a>
       <a class="btn" href="#signup">Join the Waitlist</a>
     </div>
   </div>
@@ -396,6 +418,7 @@
           <div class="error-msg">Something went wrong. Please try again.</div>
         </form>
         <p class="hero-meta">Launching soon on iOS &middot; Apple Watch or chest strap</p>
+        <p class="alt-actions"><span class="soon">Watch the video <small>soon</small></span><a href="#plan">Learn how it works</a><a href="mailto:support@challenge23.com">Ask a question</a></p>
       </div>
     </div>
 
@@ -617,6 +640,36 @@
   </div>
 </section>
 
+<!-- CALLS TO ACTION -->
+<section class="band band-ink actions-band" id="next">
+  <div class="wrap">
+    <p class="eyebrow">Your next step</p>
+    <h2>Pick where to start.</h2>
+    <div class="actions">
+      <a class="action primary" href="#signup">
+        <span class="action-k">Get the app</span>
+        <span class="action-d">Coming to the App Store. Join the waitlist and you'll hear the day it's out.</span>
+        <span class="action-go">Join the waitlist &rarr;</span>
+      </a>
+      <div class="action soon" aria-disabled="true">
+        <span class="action-k">Watch the video</span>
+        <span class="action-d">See a full 23-minute session and what the score looks like at the end.</span>
+        <span class="action-go">On YouTube soon</span>
+      </div>
+      <a class="action" href="workout.html">
+        <span class="action-k">Learn more</span>
+        <span class="action-d">How the 23 minutes are laid out and why the timing matters.</span>
+        <span class="action-go">Read about the workout &rarr;</span>
+      </a>
+      <a class="action" href="mailto:support@challenge23.com">
+        <span class="action-k">Ask a question</span>
+        <span class="action-d">Email Josh directly. You'll get a real answer.</span>
+        <span class="action-go">support@challenge23.com</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- 8. COMMUNITY -->
 <section class="band">
   <div class="wrap">
@@ -645,6 +698,7 @@
         <div class="error-msg">Something went wrong. Please try again.</div>
       </form>
     </div>
+    <p class="alt-actions center"><span class="soon">Watch the video <small>soon</small></span><a href="workout.html">Learn more</a><a href="mailto:support@challenge23.com">Ask a question</a></p>
     <p class="tagline">Challenge 23. The simplest workout. The most feedback.</p>
   </div>
 </section>
