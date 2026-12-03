@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — Challenge 23</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fafaf8;
+    --surface: #ffffff;
+    --text: #1a1a1f;
+    --text-mid: #4a4a52;
+    --text-light: #8a8a92;
+    --accent: #e04a1a;
+    --accent-warm: #c73e12;
+    --border: rgba(0,0,0,.06);
+    --border-accent: rgba(224,74,26,.15);
+    --font-head: 'Sora', sans-serif;
+    --font-body: 'Source Serif 4', Georgia, serif;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background: rgba(250,250,248,.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -.3px;
+    color: var(--text);
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    text-decoration: none;
+  }
+
+  .logo span {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .nav-cta {
+    font-family: var(--font-head);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+    padding: 8px 20px;
+    border: 1px solid var(--border-accent);
+    border-radius: 100px;
+    transition: all .3s;
+  }
+
+  .nav-cta:hover {
+    background: rgba(224,74,26,.08);
+  }
+
+  .content {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 140px 24px 80px;
+  }
+
+  .page-label {
+    font-family: var(--font-head);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-family: var(--font-head);
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.3px;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+
+  .last-updated {
+    font-family: var(--font-head);
+    font-size: 13px;
+    color: var(--text-light);
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-family: var(--font-head);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 40px;
+    margin-bottom: 16px;
+  }
+
+  h3 { font-family: var(--font-head); font-size: 16px; font-weight: 600; color: var(--text); margin-top: 28px; margin-bottom: 12px; }
+
+  p {
+    font-size: 16px;
+    color: var(--text-mid);
+    line-height: 1.75;
+    margin-bottom: 16px;
+  }
+
+  ul {
+    margin: 0 0 16px 24px;
+    color: var(--text-mid);
+  }
+
+  li {
+    font-size: 16px;
+    line-height: 1.75;
+    margin-bottom: 8px;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border-accent);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+  }
+
+  .callout p { margin-bottom: 0; }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  footer p {
+    font-family: var(--font-head);
+    font-size: 12px;
+    color: var(--text-light);
+  }
+
+  footer a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin: 0 12px;
+  }
+
+  footer a:hover {
+    color: var(--accent);
+  }
+
+  @media (max-width: 640px) {
+    nav { padding: 14px 20px; }
+    .content { padding: 120px 20px 60px; }
+  }
+
+  /* Align with the redesigned home page */
+  :root {
+    --bg: #f3f4f2; --accent: #c8420f; --accent-warm: #a9360a;
+    --border-accent: rgba(200,66,15,.2);
+    --font-body: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+  }
+  nav { background: rgba(20,23,26,.92); border-bottom: 1px solid rgba(255,255,255,.1); }
+  nav .logo { color: #f1f3f4; text-decoration: none; }
+  nav .logo span { color: #ff6f2e; }
+  nav .nav-cta { background: #c8420f; color: #fff; border: 1px solid #c8420f; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  nav .nav-cta:hover { background: #a9360a; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Challenge <span>23</span></a>
+  <a class="nav-cta" href="index.html#signup">Join the Waitlist</a>
+</nav>
+
+<div class="content">
+  <p class="page-label">Help</p>
+  <h1>Support</h1>
+  <p class="last-updated">We usually reply within two business days.</p>
+
+  <p>Email <a href="mailto:support@challenge23.com">support@challenge23.com</a> with any question about the Challenge 23 app. Tell us your iPhone model and what you were doing when the problem happened, and we will get back to you.</p>
+
+  <h2>Common questions</h2>
+
+  <h3>What do I need to do a session?</h3>
+  <p>An iPhone and a way to measure your heart rate: a Bluetooth chest strap or armband, or an Apple Watch. No other equipment. If you have neither yet, you can run a simulated session from Settings to see how the workout and scoring work.</p>
+
+  <h3>My heart rate monitor will not connect</h3>
+  <p>Wet the strap's contacts and put it on before you open the app, make sure Bluetooth is on, and check that Challenge 23 has Bluetooth permission in iOS Settings. If the strap is connected to another app or device, disconnect it there first.</p>
+
+  <h3>How does it work with Apple Watch?</h3>
+  <p>Install the Challenge 23 app on your watch. When you start a session on your iPhone, the watch app opens by itself, measures your heart rate and shows the current interval. Allow Health access on both the iPhone and the watch when asked. If the watch app does not open, open it on the watch and start the session again.</p>
+
+  <h3>Where is my workout history if I change phones?</h3>
+  <p>Sign in with the same Apple ID on the new phone. Your sessions and profile are backed up to your account and restore after you sign in.</p>
+
+  <h3>How do I delete my account?</h3>
+  <p>In the app, go to Settings &rarr; Profile &rarr; Delete Account. This permanently deletes your account, sessions and profile from our servers. Workouts already saved to Apple Health stay in Apple Health, where you can remove them yourself.</p>
+
+  <h3>Is Challenge 23 a medical device?</h3>
+  <p>No. It is a fitness measurement tool and does not diagnose or treat any condition. Talk to your physician before starting this or any exercise program.</p>
+
+  <h2>Privacy and data requests</h2>
+  <p>For a copy of your data or any privacy question, email <a href="mailto:privacy@challenge23.com">privacy@challenge23.com</a>. See our <a href="privacy.html">Privacy Policy</a> and <a href="health-data.html">Consumer Health Data Privacy Policy</a>.</p>
+
+  <h2>Mailing address</h2>
+  <p>Challenge 23, 17330 W Center Rd, STE 110 Box 123, Omaha, NE 68130</p>
+</div>
+
+<footer>
+  <p>© 2026 Challenge 23 · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="health-data.html">Consumer Health Data Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
