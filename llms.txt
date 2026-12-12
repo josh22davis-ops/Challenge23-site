@@ -1,0 +1,24 @@
+# Challenge 23
+
+> Challenge 23 is a 23-minute hybrid HIIT workout and iOS app that measures your heart rate second by second with an Apple Watch or Bluetooth chest strap, then gives you a score after every session. The goal is proof of progress: you see your cardiovascular fitness, especially heart rate recovery, improve weeks before the mirror or the scale changes. The app is launching soon on iOS; a waitlist is open at https://challenge23.com/#signup.
+
+Key facts:
+- Workout length: 23 minutes. 5-minute warm-up; five 3-minute cycles of 1 minute work, 1 minute recovery, 1 minute isometric hold; a final 1-minute work segment; 2-minute cooldown.
+- Equipment: an iPhone plus an Apple Watch or a Bluetooth heart rate strap or armband. Bodyweight moves such as jumping jacks, push-ups and squats. No other equipment.
+- Scores after every session: Effort Score (letter grade), Heart Rate Recovery (bpm drop in the minute after each push), Training Quality (0 to 100).
+- Suggested frequency: beginners 1 to 2 sessions a week for the first month or two, then build up to 3 a week.
+- Founder: Josh Davis. Based in Omaha, Nebraska. Contact: support@challenge23.com.
+- Challenge 23 is a fitness measurement tool, not a medical device.
+
+## Pages
+
+- [Home](https://challenge23.com/): what Challenge 23 is, how the score works, and answers to common questions
+- [The science behind the 23-minute workout](https://challenge23.com/workout.html): minute-by-minute structure and the research behind work, recovery and isometric holds
+- [System Log](https://challenge23.com/system-log.html): what the heart, blood vessels and mitochondria build in the weeks before visible change
+- [Support](https://challenge23.com/support.html): device setup, Apple Watch, account and data questions
+
+## Policies
+
+- [Privacy Policy](https://challenge23.com/privacy.html)
+- [Consumer Health Data Privacy Policy](https://challenge23.com/health-data.html)
+- [Terms of Service](https://challenge23.com/terms.html)
