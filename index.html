@@ -153,6 +153,32 @@
     padding: 22px 22px 18px;
   }
   .engine svg { display: block; width: 100%; height: auto; }
+
+  /* VIDEO BUTTONS + PLAYER */
+  .watch {
+    display: flex; align-items: center; gap: 12px; cursor: pointer;
+    font-family: var(--font-head); font-weight: 600; color: var(--on-ink);
+    background: transparent; border: 1px solid var(--ink-line); border-radius: 12px;
+    transition: border-color .2s, background .2s;
+  }
+  .watch:hover { border-color: var(--ember); background: rgba(255,111,46,.08); }
+  .watch .play {
+    flex: none; display: grid; place-items: center; border-radius: 50%;
+    background: var(--ember-deep); color: #fff;
+  }
+  .watch .play svg { display: block; margin-left: 2px; }
+  .watch small { display: block; font-family: var(--font-num); font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--on-ink-mid); margin-top: 2px; }
+  .watch-big { width: 100%; padding: 16px 20px; font-size: 19px; text-align: left; margin-bottom: 16px; }
+  .watch-big .play { width: 52px; height: 52px; }
+  .watch-small { padding: 7px 14px 7px 8px; font-size: 14px; margin-bottom: 14px; border-radius: 999px; }
+  .watch-small .play { width: 28px; height: 28px; }
+  .video-modal { border: none; padding: 0; background: transparent; width: min(1100px, 94vw); max-width: none; margin: auto; overflow: visible; }
+  .video-modal::backdrop { background: rgba(10,12,14,.86); backdrop-filter: blur(4px); }
+  .video-modal video { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; background: #000; border-radius: 14px; }
+  .video-close {
+    position: absolute; top: -46px; right: 0; width: 38px; height: 38px; border-radius: 50%; cursor: pointer;
+    border: 1px solid rgba(255,255,255,.25); background: rgba(20,23,26,.8); color: #fff; font-size: 22px; line-height: 1;
+  }
   .lung-outline { fill: none; stroke: color-mix(in srgb, var(--ember) calc(var(--lvl) * 70%), var(--dim)); stroke-width: 2.5; transition: stroke .9s; }
   .lung-air { fill: color-mix(in srgb, var(--ember) calc(var(--lvl) * 55%), #3a4148); transition: fill .9s; }
   .lung-level { transform: translateY(calc((1 - var(--lvl)) * 120px)); transition: transform 1.1s cubic-bezier(.3,.7,.2,1); }
@@ -369,7 +395,7 @@
     .hero-grid, .insight-grid, .guide-grid, .pair, .proof-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
     .pair, .proof-grid { gap: 20px; }
     .steps, .social-grid, .build { grid-template-columns: minmax(0, 1fr); }
-    .engine { max-width: 420px; }
+    .engine, .hero-side { max-width: 420px; }
     .nav-links a.plain { display: none; }
     #workout-chart { height: 320px; }
   }
@@ -423,6 +449,10 @@
       </div>
 
       <div class="form-wrap" id="signup">
+        <button type="button" class="watch watch-small" data-video aria-label="Watch the video, 2 minutes">
+          <span class="play"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1 L11 6 L2 11 Z" fill="currentColor"/></svg></span>
+          Watch the video
+        </button>
         <form class="email-form" action="https://script.google.com/macros/s/AKfycbyRLNWDLtjCwIUudarNPFmSYh_Kzw9gwt9wAjl9KqIYnynJUifZBiDx_SIISWBfKjw/exec" method="POST" target="hidden_iframe" onsubmit="handleSubmit(this)">
           <input type="email" id="email-top" name="email" placeholder="Your email address" aria-label="Your email address" required autocomplete="email">
           <input type="hidden" name="timestamp">
@@ -431,10 +461,15 @@
           <div class="error-msg">Something went wrong. Please try again.</div>
         </form>
         <p class="hero-meta">Launching soon on iOS &middot; Apple Watch or chest strap</p>
-        <p class="alt-actions"><span class="soon">Watch the video <small>soon</small></span><a href="#plan">Learn how it works</a><a href="mailto:support@challenge23.com">Ask a question</a></p>
+        <p class="alt-actions"><a href="#plan">Learn how it works</a><a href="mailto:support@challenge23.com">Ask a question</a></p>
       </div>
     </div>
 
+    <div class="hero-side">
+    <button type="button" class="watch watch-big" data-video>
+      <span class="play"><svg width="20" height="20" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1 L11 6 L2 11 Z" fill="currentColor"/></svg></span>
+      <span>Watch: I asked AI for the best workout<small>2 min &middot; with Coach Cap</small></span>
+    </button>
     <figure class="engine" id="engine" aria-label="Illustration: a heart and lungs growing brighter and fuller as sessions and score go up">
       <svg viewBox="40 20 280 250" role="img" aria-hidden="true">
         <defs>
@@ -459,6 +494,7 @@
       </dl>
       <figcaption class="fig-note">Illustration. Example scores.</figcaption>
     </figure>
+    </div>
   </div>
   <div class="wrap">
     <div class="nohype">
@@ -739,10 +775,18 @@
         <div class="error-msg">Something went wrong. Please try again.</div>
       </form>
     </div>
-    <p class="alt-actions center"><span class="soon">Watch the video <small>soon</small></span><a href="workout.html">Learn more</a><a href="mailto:support@challenge23.com">Ask a question</a></p>
+    <p class="alt-actions center"><a href="about.html#video" data-video>Watch the video</a><a href="workout.html">Learn more</a><a href="mailto:support@challenge23.com">Ask a question</a></p>
     <p class="tagline">Challenge 23. The simplest workout. The most feedback.</p>
   </div>
 </section>
+
+<dialog class="video-modal" id="video-modal" aria-label="Video: I asked AI for the best workout">
+  <button type="button" class="video-close" aria-label="Close video">&times;</button>
+  <video controls playsinline preload="none" poster="media/coach-cap-ai-and-hiit-poster.jpg">
+    <source src="media/coach-cap-ai-and-hiit.mp4" type="video/mp4">
+    <track kind="captions" src="media/coach-cap-ai-and-hiit.en.vtt" srclang="en" label="English">
+  </video>
+</dialog>
 
 <iframe name="hidden_iframe" id="hidden_iframe" title="Form submission" style="display:none;"></iframe>
 
@@ -760,6 +804,24 @@
 </footer>
 
 <script>
+  // Video buttons open the player in a pop-up; closing it stops playback.
+  (function() {
+    var modal = document.getElementById('video-modal');
+    if (!modal) return;
+    var video = modal.querySelector('video');
+    function open(e) {
+      if (typeof modal.showModal !== 'function') return; // very old browsers: follow the link or do nothing
+      e.preventDefault();
+      modal.showModal();
+      var p = video.play();
+      if (p && p.catch) p.catch(function() {});
+    }
+    document.querySelectorAll('[data-video]').forEach(function(el) { el.addEventListener('click', open); });
+    modal.querySelector('.video-close').addEventListener('click', function() { modal.close(); });
+    modal.addEventListener('click', function(e) { if (e.target === modal) modal.close(); });
+    modal.addEventListener('close', function() { video.pause(); });
+  })();
+
   function handleSubmit(form) {
     form.querySelector('input[name="timestamp"]').value = new Date().toISOString();
     setTimeout(function() { form.classList.add('success'); }, 1000);
