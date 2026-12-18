@@ -1,0 +1,28 @@
+# Challenge 23
+
+> Challenge 23 is a 23-minute bodyweight interval (HIIT) workout and iOS app. It reads your heart rate from an Apple Watch or Bluetooth chest strap and measures every rest, so you can track your heart rate recovery from one session to the next. It's on the App Store for iPhone and Apple Watch: https://apps.apple.com/app/id6759027706
+
+Key facts:
+- Workout length: 23 minutes. 5-minute warm-up; five 3-minute cycles of 1 minute work, 1 minute recovery, 1 minute hold; a final 1-minute work segment; 2-minute cooldown.
+- Heart rate recovery: after every work minute the app records how far your heart rate drops in 60 seconds (five 60-second recoveries), plus a two-minute drop at the end.
+- Equipment: an iPhone plus an Apple Watch or a Bluetooth heart rate strap. Bodyweight moves such as jumping jacks, push-ups and squats. No weights, no gym.
+- Scores after every session: Effort Score, heart rate recovery and Training Quality.
+- Free heart rate recovery test (no app needed, any watch that shows heart rate): https://challenge23.com/heart-rate-recovery-test.html
+- Suggested frequency for beginners: 1 to 2 sessions a week for the first month or two, then build up to 3 a week.
+- Founder: Josh Davis. Contact: support@challenge23.com.
+- Challenge 23 is a fitness tool, not a medical device. Its research basis is interval training in general; Challenge 23 itself hasn't been studied.
+
+## Pages
+
+- [Home](https://challenge23.com/): what Challenge 23 is and how the score works
+- [Heart rate recovery test](https://challenge23.com/heart-rate-recovery-test.html): a free guided test with a timer, plus answers on what heart rate recovery is, how to measure it, and how it differs from Apple's Cardio Fitness
+- [The 23-minute workout](https://challenge23.com/workout.html): minute-by-minute structure and why each minute is there
+- [System Log](https://challenge23.com/system-log.html): what the body builds in the weeks before visible change
+- [About](https://challenge23.com/about.html): what Challenge 23 believes
+- [Support](https://challenge23.com/support.html): device setup, membership, account and data questions
+
+## Policies
+
+- [Privacy Policy](https://challenge23.com/privacy.html)
+- [Consumer Health Data Privacy Policy](https://challenge23.com/health-data.html)
+- [Terms of Service](https://challenge23.com/terms.html)
