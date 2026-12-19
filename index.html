@@ -4,11 +4,59 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Challenge 23 | The Simplest Workout. The Most Feedback.</title>
-<meta name="description" content="Challenge 23 is a simple 23-minute HIIT workout with proof of progress. It is precisely measured, so you can see your cardiovascular fitness improve session after session.">
+<meta name="description" content="Challenge 23 is a simple 23-minute HIIT workout with proof of progress. Every rest is measured, so you can track your heart rate recovery session after session.">
 <meta property="og:title" content="Challenge 23 | The Simplest Workout. The Most Feedback.">
-<meta property="og:description" content="Simple HIIT workout. With proof of progress. A precisely measured 23 minutes that shows your cardiovascular fitness improving session after session.">
+<meta property="og:description" content="Simple HIIT workout. With proof of progress. A 23-minute workout where every rest is measured, so you can track your heart rate recovery session after session.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://challenge23.com/">
+<meta property="og:site_name" content="Challenge 23">
+<meta property="og:image" content="https://challenge23.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Challenge 23: Simple HIIT workout. With proof of progress.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://challenge23.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://challenge23.com/#org",
+   "name": "Challenge 23",
+   "url": "https://challenge23.com/",
+   "logo": "https://challenge23.com/apple-touch-icon.png",
+   "email": "support@challenge23.com",
+   "founder": {
+    "@type": "Person",
+    "name": "Josh Davis"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://challenge23.com/#site",
+   "name": "Challenge 23",
+   "url": "https://challenge23.com/",
+   "publisher": {
+    "@id": "https://challenge23.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Challenge 23: HIIT Workout",
+   "operatingSystem": "iOS",
+   "applicationCategory": "HealthApplication",
+   "url": "https://apps.apple.com/app/id6759027706",
+   "description": "A 23-minute bodyweight interval workout for iPhone with an Apple Watch or chest strap. Every rest is measured, so you can track your heart rate recovery session after session.",
+   "publisher": {
+    "@id": "https://challenge23.com/#org"
+   }
+  }
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
@@ -426,6 +474,7 @@
     <div class="nav-links">
       <a class="plain" href="about.html">About</a>
       <a class="plain" href="system-log.html">System Log</a>
+      <a class="plain" href="heart-rate-recovery-test.html">Recovery test</a>
       <a class="plain" href="#plan">How it works</a>
       <a class="plain" href="#feedback">The score</a>
       <a class="plain" href="mailto:support@challenge23.com">Ask a question</a>
@@ -502,9 +551,9 @@
       <p>Get ready for insight into real progress, and real excitement for your next workout.</p>
     </div>
     <aside class="lungfact">
-      <div class="num">84%</div>
-      <p><strong>of the fat you lose leaves through your lungs, as carbon dioxide.</strong>
-      Your heart and lungs are the engine that burns fat and powers the work that builds muscle. Challenge 23 measures that engine, so your score shows it getting stronger.</p>
+      <div class="num">60s</div>
+      <p><strong>after every push, the app measures how far your heart rate drops.</strong>
+      Your heart and lungs are the engine that powers the work. Challenge 23 measures that engine on the same clock every session, so each score compares with the last.</p>
     </aside>
   </div>
 </header>
@@ -525,17 +574,17 @@
         <p>Challenge 23 is intense on purpose. In head-to-head studies, short, high-intensity training matched the fitness gains of much longer steady workouts in a fraction of the time. That's why 23 minutes is enough.</p>
       </div>
       <div class="fast-card">
-        <div class="fast-num">2 weeks</div>
-        <h3>Your cardiovascular system responds fast.</h3>
-        <p>Your heart and lungs respond to a hybrid HIIT workout long before your body looks any different. In training studies, measurable changes showed up within two weeks, after about six sessions.</p>
+        <div class="fast-num">Inside first</div>
+        <h3>Your heart and lungs respond first.</h3>
+        <p>Your heart and lungs respond to training before your body looks any different. How fast varies from person to person, so Challenge 23 tracks the trend, not one day.</p>
       </div>
       <div class="fast-card">
         <div class="fast-num">Every session</div>
         <h3>Seeing it keeps you going.</h3>
-        <p>Progress you can see is the best reason to come back. Challenge 23 scores that early change each time you finish, so the weeks that used to feel like nothing become the weeks you watch yourself improve.</p>
+        <p>Progress you can see is the best reason to come back. Challenge 23 scores that early change each time you finish, so the weeks that used to feel like nothing become weeks where you can see where you stand.</p>
       </div>
     </div>
-    <p class="fig-note">These findings come from published studies of high-intensity training (for example Journal of Physiology, 2006; 575: 901 and Journal of Applied Physiology, 2007; 102: 1439), not from Challenge 23 users. Results vary from person to person.</p>
+    <p class="fig-note">These findings come from published studies of high-intensity training in general (for example Journal of Physiology, 2006; 575: 901), not from Challenge 23 users. Challenge 23 itself hasn't been studied. Results vary from person to person.</p>
   </div>
 </section>
 
@@ -554,14 +603,13 @@
       </p>
     </div>
     <aside class="fact">
-      <div class="big">CO<sub>2</sub></div>
-      <h3>Fat doesn't melt. You breathe it out.</h3>
+      <div class="big">1:00</div>
+      <h3>Every rest is measured.</h3>
       <p style="color: var(--text-mid); margin-top: 12px;">
-        Fat is burned with oxygen and turned into carbon dioxide, and about 84% of it leaves one breath at a time.
-        Your heart and lungs bring the oxygen in and carry the fat out.
+        After each push you recover for a full minute, lying down if you can.
+        The app records how far your heart rate drops, the same way every session, so your scores stay comparable.
       </p>
-      <p class="burn">So when it gets hard, remember: the struggle is the burn.</p>
-      <cite>Source: Meerman &amp; Brown, &ldquo;When somebody loses weight, where does the fat go?&rdquo; BMJ, 2014.</cite>
+      <p class="burn">So when it gets hard, remember: the rest is where the number comes from.</p>
     </aside>
   </div>
   <div class="wrap">
@@ -579,7 +627,7 @@
       <li>
         <div class="step-num">03 &middot; MITOCHONDRIA</div>
         <h3>More furnaces in every cell</h3>
-        <p>Inside every muscle cell, mitochondria are where oxygen is used to burn fuel. Training makes them multiply and grow, so each cell can take in more oxygen and burn more fat.</p>
+        <p>Inside every muscle cell, mitochondria are where oxygen is used to burn fuel. Training makes them multiply and grow, so each cell can use more oxygen.</p>
       </li>
     </ol>
     <p class="build-line">None of this shows in the mirror. It shows in how your heart responds, and that's what Challenge 23 measures.</p>
@@ -621,11 +669,12 @@
       </li>
       <li>
         <div class="step-num">STEP 3</div>
-        <h3>Watch your score climb</h3>
-        <p>Every session ends with a score. Session after session, you watch your heart rate recovery improve.</p>
+        <h3>Watch your trend</h3>
+        <p>Every session ends with a score, so you can see how your heart rate recovery changes from one session to the next.</p>
       </li>
     </ol>
     <p class="plan-cta"><a class="btn" href="https://apps.apple.com/app/id6759027706">Get the App</a></p>
+    <p class="fig-note">Curious where you start? <a href="heart-rate-recovery-test.html" style="color:inherit">Take the free heart rate recovery test</a>. It takes about seven minutes and a watch that shows your heart rate.</p>
   </div>
 </section>
 
@@ -795,6 +844,7 @@
     <span>&copy; 2026 Challenge 23 &middot; Patent Pending</span>
     <a href="about.html">About</a>
     <a href="workout.html">The 23-minute workout</a>
+    <a href="heart-rate-recovery-test.html">Heart rate recovery test</a>
     <a href="system-log.html">System Log</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms</a>
