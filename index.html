@@ -3,12 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Challenge 23 | The Simplest Workout. The Most Feedback.</title>
-<meta name="description" content="Challenge 23 is a simple 23-minute HIIT workout with proof of progress. It is precisely measured, so you can see your cardiovascular fitness improve session after session.">
-<meta property="og:title" content="Challenge 23 | The Simplest Workout. The Most Feedback.">
-<meta property="og:description" content="Simple HIIT workout. With proof of progress. A precisely measured 23 minutes that shows your cardiovascular fitness improving session after session.">
+<title>Challenge 23 | 23-Minute HIIT Workout With Proof of Progress</title>
+<meta name="description" content="Challenge 23 is a 23-minute HIIT workout and iOS app that scores every session from your heart rate, so you can see your cardiovascular fitness improve week after week.">
+<link rel="canonical" href="https://challenge23.com/">
+<meta property="og:site_name" content="Challenge 23">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Challenge 23 | 23-Minute HIIT Workout With Proof of Progress">
+<meta property="og:description" content="Challenge 23 is a 23-minute HIIT workout and iOS app that scores every session from your heart rate, so you can see your cardiovascular fitness improve week after week.">
 <meta property="og:url" content="https://challenge23.com/">
+<meta property="og:image" content="https://challenge23.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Challenge 23: Simple HIIT workout. With proof of progress.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
@@ -416,7 +425,137 @@
     .heart, .syslog .cursor { animation: none; }
     .lung-level, .lung-outline, .lung-air, .heart, .heart-glow { transition: none; }
   }
+  .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; margin-top: 44px; }
+  .faq-item { border-top: 2px solid var(--line); padding-top: 18px; }
+  .faq-item h3 { font-size: 19px; font-weight: 600; }
+  .faq-item p { font-size: 16px; color: var(--text-mid); margin-top: 8px; }
+  @media (max-width: 760px) { .faq-grid { grid-template-columns: 1fr; } }
 </style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://challenge23.com/#org",
+  "name": "Challenge 23",
+  "url": "https://challenge23.com/",
+  "logo": "https://challenge23.com/apple-touch-icon.png",
+  "email": "support@challenge23.com",
+  "founder": {
+   "@type": "Person",
+   "name": "Josh Davis"
+  },
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "17330 W Center Rd, STE 110 Box 123",
+   "addressLocality": "Omaha",
+   "addressRegion": "NE",
+   "postalCode": "68130",
+   "addressCountry": "US"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://challenge23.com/#website",
+  "name": "Challenge 23",
+  "url": "https://challenge23.com/",
+  "publisher": {
+   "@id": "https://challenge23.com/#org"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Challenge 23",
+  "operatingSystem": "iOS",
+  "applicationCategory": "HealthApplication",
+  "description": "A 23-minute HIIT workout that measures your heart rate second by second with an Apple Watch or chest strap and scores every session, so you can see your cardiovascular fitness and heart rate recovery improve.",
+  "url": "https://challenge23.com/",
+  "publisher": {
+   "@id": "https://challenge23.com/#org"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "What is Challenge 23?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Challenge 23 is a 23-minute HIIT workout and an iOS app that measures your heart rate second by second and gives you a score after every session. It shows your cardiovascular fitness improving, especially how fast your heart rate recovers, weeks before the mirror or the scale changes."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is 23 minutes of HIIT enough to get fitter?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "For most people, yes. In head-to-head studies, short high-intensity training matched the fitness gains of much longer steady workouts in a fraction of the time. Measurable changes in the heart and lungs showed up within about two weeks, after roughly six sessions. Results vary from person to person."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How is the 23-minute workout structured?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "A 5-minute warm-up, then five 3-minute cycles of 1 minute of hard work, 1 minute of recovery and 1 minute of an isometric hold. A final minute of work and a 2-minute cooldown finish the session. The timing never changes, so every session can be compared with the last."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What is hybrid HIIT?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Most HIIT alternates work and rest. Challenge 23 adds a third minute to each cycle: an isometric hold, such as a plank, that keeps your heart working without movement. Research on isometric training has found meaningful drops in resting blood pressure. Challenge 23 itself has not been tested for blood pressure."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What is heart rate recovery and why does it matter?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Heart rate recovery is how far your heart rate drops in the minute after hard effort. A faster drop generally means a fitter heart, and it is a strong predictor of cardiovascular health. Challenge 23 measures it after every push, so you can watch it improve session after session."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What equipment do I need?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "An iPhone and a way to measure heart rate: an Apple Watch or a Bluetooth chest strap or armband. The moves are bodyweight exercises you already know, like jumping jacks, push-ups and squats. No gym and no other gear."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How often should I do Challenge 23?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "If you are new to high-intensity training, start with 1 to 2 sessions a week for the first month or two. Pushes reach 85 to 95% of your max heart rate, so recovery matters. Then build up to 3 sessions a week."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "When can I get the app?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Challenge 23 is launching soon on iOS. Join the waitlist and we will email you the day it is on the App Store."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is Challenge 23 a medical device?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. It is a fitness measurement tool and does not diagnose or treat any condition. Talk to your physician before starting this or any exercise program."
+    }
+   }
+  ]
+ }
+]
+</script>
 </head>
 <body>
 
@@ -761,6 +900,51 @@
   </div>
 </section>
 
+<!-- FAQ: direct answers for search and AI answer engines (kept in sync with the FAQPage JSON-LD in the head) -->
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">Questions</p>
+    <h2>Common questions.</h2>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h3>What is Challenge 23?</h3>
+        <p>Challenge 23 is a 23-minute HIIT workout and an iOS app that measures your heart rate second by second and gives you a score after every session. It shows your cardiovascular fitness improving, especially how fast your heart rate recovers, weeks before the mirror or the scale changes.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is 23 minutes of HIIT enough to get fitter?</h3>
+        <p>For most people, yes. In head-to-head studies, short high-intensity training matched the fitness gains of much longer steady workouts in a fraction of the time. Measurable changes in the heart and lungs showed up within about two weeks, after roughly six sessions. Results vary from person to person.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How is the 23-minute workout structured?</h3>
+        <p>A 5-minute warm-up, then five 3-minute cycles of 1 minute of hard work, 1 minute of recovery and 1 minute of an isometric hold. A final minute of work and a 2-minute cooldown finish the session. The timing never changes, so every session can be compared with the last.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is hybrid HIIT?</h3>
+        <p>Most HIIT alternates work and rest. Challenge 23 adds a third minute to each cycle: an isometric hold, such as a plank, that keeps your heart working without movement. Research on isometric training has found meaningful drops in resting blood pressure. Challenge 23 itself has not been tested for blood pressure.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is heart rate recovery and why does it matter?</h3>
+        <p>Heart rate recovery is how far your heart rate drops in the minute after hard effort. A faster drop generally means a fitter heart, and it is a strong predictor of cardiovascular health. Challenge 23 measures it after every push, so you can watch it improve session after session.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What equipment do I need?</h3>
+        <p>An iPhone and a way to measure heart rate: an Apple Watch or a Bluetooth chest strap or armband. The moves are bodyweight exercises you already know, like jumping jacks, push-ups and squats. No gym and no other gear.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How often should I do Challenge 23?</h3>
+        <p>If you are new to high-intensity training, start with 1 to 2 sessions a week for the first month or two. Pushes reach 85 to 95% of your max heart rate, so recovery matters. Then build up to 3 sessions a week.</p>
+      </div>
+      <div class="faq-item">
+        <h3>When can I get the app?</h3>
+        <p>Challenge 23 is launching soon on iOS. Join the waitlist and we will email you the day it is on the App Store.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is Challenge 23 a medical device?</h3>
+        <p>No. It is a fitness measurement tool and does not diagnose or treat any condition. Talk to your physician before starting this or any exercise program.</p>
+      </div>
+    </div>
+  </div>
+</section>
 <!-- 9. SUCCESS + CALL TO ACTION -->
 <section class="band band-ink close">
   <div class="wrap">
